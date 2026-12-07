@@ -1,0 +1,31 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Downloaded data and backups
+downloaded_questions/
+*.bak.json
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Debug files
+exam_page_debug.html
+
+# Local files
+question_ids copy.json

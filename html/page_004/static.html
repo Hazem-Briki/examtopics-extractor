@@ -1,0 +1,1381 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Static Questions - Page 4</title>
+
+    <style>
+
+        
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+.question {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.question-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #eee;
+}
+
+.status-complete {
+    background: #d8f3dc;
+    color: #176b36;
+}
+
+.status-incomplete {
+    background: #ffe0e0;
+    color: #a40000;
+}
+
+.status-review_required {
+    background: #fff0c2;
+    color: #805500;
+}
+
+.publication-date {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.question-text {
+    white-space: pre-wrap;
+    margin-bottom: 20px;
+}
+
+.question-image {
+    margin: 15px 0;
+}
+
+.question-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.options {
+    margin-top: 15px;
+}
+
+.option {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f7f8fa;
+    border-radius: 5px;
+}
+
+.option strong {
+    min-width: 25px;
+}
+
+.empty-question,
+.empty-options {
+    color: #777;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+.missing-information {
+    background: #fff8e5;
+    border-left: 4px solid #e0a000;
+    padding: 12px 15px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+.missing-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.missing-information ul {
+    margin: 5px 0 0 20px;
+    padding: 0;
+}
+
+.source-link {
+    margin-top: 15px;
+}
+
+.source-link a {
+    color: #1769aa;
+    text-decoration: none;
+}
+
+.source-link a:hover {
+    text-decoration: underline;
+}
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Static Questions - Page 4</h1>
+
+        
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 61</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are supporting an EU-based deployment with GDPR obligations. Which combination of measures best supports the deployment’s GDPR posture?
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>disabling all data-retention configuration, redaction controls, and data-subject-rights handling to simplify day-to-day operations, accepting the resulting GDPR compliance exposure</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>enterprise-tier deployment with a signed Data Processing Addendum, defined data-retention configuration, redaction of personal data not needed for the task, and documented data-subject-rights handling</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>pasting full EU personal data into every prompt to “give Claude complete context” without considering purpose limitation, data minimization, or the organization’s Data Processing Addendum obligations</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>using a personal Claude account tier for processing EU personal data at scale, with no signed Data Processing Addendum and no documented data-subject-rights handling procedure</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430399-exam-ccar-p-topic-1-question-61-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 62</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are configuring tool permissions for a Claude-based assistant. The assistant’s defined responsibilities require read access to a knowledge base and write access to a draft queue, and nothing else. Which scoping design best applies least privilege?
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Allow access to all tools with read permissions globally and restrict write permissions to the draft-queue tool, without scoping to only the specific tools required for defined tasks.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Per-role allow-list of exactly the read-knowledge-base and write-draft-queue tools, enforced at the orchestration layer.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Allow access to every tool in the catalog and rely on the model to decline tools it should not use.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Disable all tools entirely to achieve a minimal permission surface, accepting that the assistant can no longer perform the read-knowledge base or write-draft-queue tasks it was designed for.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430376-exam-ccar-p-topic-1-question-62-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 63</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            A Claude architect is implementing safety controls for a customer-facing advice assistant that must never provide regulated investment recommendations. Which two guardrail implementations most directly enforce this constraint? (Choose two.)
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Log all user queries to a SIEM for post-hoc compliance review.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Limit session length to reduce the volume of queries processed per user per day.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Add an output classifier that detects and blocks responses containing regulated investment-recommendation language.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Define explicit out-of-scope categories in the system prompt with fixed refusal phrasing for investment advice requests.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Increase response temperature to introduce variability that reduces the likelihood of specific recommendations.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430407-exam-ccar-p-topic-1-question-63-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 64</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            When communicating an architectural decision to a security and compliance reviewer, which content set is most aligned with that audience&#x27;s primary concerns?
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>implementation timeline, component interfaces, and deployment sequence for the engineering team</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>feature delivery schedule, roadmap dependencies, and scope boundaries for the product manager</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>decision rationale, business outcomes, and high-level risk summary for executive review</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>threat model, control mappings, residual-risk acceptance criteria, and audit traceability</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430413-exam-ccar-p-topic-1-question-64-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 65</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            During an architectural review, the security team identifies a risk that adversarial content injected into retrieved documents could manipulate the model’s behavior. Which mitigation most directly addresses this threat?
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Score outputs against a stable adversarial evaluation set on each model-version change.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Restrict outbound tool calls to an approved destination allow-list.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Treat all retrieved content as untrusted input and apply input classifiers with output validation.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Require citations for each claim and constrain responses to source-supported content.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430401-exam-ccar-p-topic-1-question-65-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 66</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1366790-exam-ccar-p-topic-1-question-66-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 67</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            The compliance team at a firm has approved a Claude Skill that generates client-facing investment summaries. The Skill includes the firm’s required disclaimers and prohibited-language list. A product manager has asked whether additional guardrails are needed at the application layer or whether the Skill alone is sufficient. Which two guardrail responsibilities should remain at the application layer rather than the Skill? (Choose two.) Each correct answer presents part of the solution.
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Apply the disclaimer template that the compliance team has standardized firm-wide.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Format output sections according to the firm’s standardized house style guidelines.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Apply the prohibited-language list that the compliance team maintains and updates.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Log every generated summary to the firm’s compliance audit trail for retention.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Verify the requesting user is authorized to generate investment summaries at all.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430385-exam-ccar-p-topic-1-question-67-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 68</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            A security audit uncovers two issues: (1) all end users share a single API key, and (2) tool calls are executed without logging the initiating user. Which two mitigations directly address these specific findings? (Choose two.)
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Replace the shared API key with per-user OAuth tokens carrying scope-restricted permissions.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Validate structured outputs against a schema before downstream actions are executed.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Move credentials out of the prompt context and resolve them from a server-side secret store.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Enforce RBAC at the retrieval layer before content enters the model context.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Add actor attribution to tool-call logs so each call records the initiating user identity.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430417-exam-ccar-p-topic-1-question-68-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 69</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1329975-exam-ccar-p-topic-1-question-69-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 70</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are designing a human-in-the-loop validation workflow for a new Claude-based deployment and must complete the design steps before piloting the workflow. Which two steps must be completed BEFORE piloting the workflow with a representative subset of traffic? (Choose two.) Each correct answer presents part of the solution.
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Onboard the reviewer pool with role-specific training on the check criteria and escalation procedures.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Iterate the workflow design based on observed pilot findings before broader rollout to production.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Document the workflow with check criteria, escalation paths, and service-level agreements (SLAs) for each step.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Define the sampling strategy and the escalation criteria at each oversight point in the pipeline.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Identify the decision points in the pipeline that require human oversight by impact and reversibility.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430390-exam-ccar-p-topic-1-question-70-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 71</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1365860-exam-ccar-p-topic-1-question-71-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 72</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1367309-exam-ccar-p-topic-1-question-72-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 73</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            A loan pre-qualification assistant shows 94 percent approval recommendations that match the human underwriter decision. The fairness team has reviewed approval rate parity across protected groups and reported no significant difference. A board member has asked whether this evidence is sufficient to declare the assistant fair. Which two Discernment-competency findings should you report? (Choose two.) Each correct answer presents part of the solution.
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>A larger sample is needed before any meaningful fairness claim can be made about the model.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>The fairness team’s review process likely missed at least some of the protected groups studied.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Match with human underwriters does not establish freedom from underwriter-introduced bias.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>The 94 percent match rate is sufficient evidence of fairness for the assistant’s decisions.</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Approval rate parity does not by itself assess error rate parity across protected groups.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430382-exam-ccar-p-topic-1-question-73-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 74</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            An architect at Trenova Systems, Inc. is reviewing two draft communication packages for the same architectural decision. Package 1 contains a threat model, residual-risk register, and control-mapping table. Package 2 contains a list of capabilities delivered and feature-level roadmap dependencies. Which two audiences are correctly matched to these packages? (Choose two.)
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>Package 2 --&gt; executive sponsor</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>Package 1 --&gt; engineering implementation team</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>Package 2 --&gt; product manager owning the roadmap</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>Package 2 --&gt; security and compliance reviewer</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>E.</strong>
+
+                <span>Package 1 --&gt; security and compliance reviewer</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430370-exam-ccar-p-topic-1-question-74-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 75</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1353626-exam-ccar-p-topic-1-question-75-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 76</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            A senior architect is preparing briefing materials on a new retrieval architecture. The executive sponsor has requested a summary of the architectural decision. Which framing is most appropriate for that audience?
+        </div>
+        <div class="options">
+            <div class="option">
+
+                <strong>A.</strong>
+
+                <span>capabilities delivered, scope implications, and feature-level dependencies on the roadmap</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>B.</strong>
+
+                <span>technical alternatives evaluated, implementation implications, and component-level consequences</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>C.</strong>
+
+                <span>threat model, control mappings, residual-risk acceptance, and audit traceability</span>
+
+            </div>
+            
+            <div class="option">
+
+                <strong>D.</strong>
+
+                <span>business outcomes achieved, trade-offs accepted, and high-level risks acknowledge</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430424-exam-ccar-p-topic-1-question-76-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 77</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1350165-exam-ccar-p-topic-1-question-77-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 78</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1339452-exam-ccar-p-topic-1-question-78-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 79</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1356650-exam-ccar-p-topic-1-question-79-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 80</h2>
+
+            <span class="status status-incomplete">
+                incomplete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: Not available
+        </div>
+        
+        <div class="empty-question">
+            Question text is not available.
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="missing-information">
+
+            <div class="missing-title">
+                Missing information
+            </div>
+
+            <ul>
+        <li>Question text</li><li>Options</li><li>Publication date</li>
+            </ul>
+
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/1331826-exam-ccar-p-topic-1-question-80-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    </div>
+
+</body>
+
+</html>
