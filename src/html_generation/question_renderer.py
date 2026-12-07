@@ -125,18 +125,20 @@ def render_question(question, randomize_options=False):
 
         question_html += '<div class="options">'
 
-        for index, option in enumerate(options):
+        for option in options:
 
-            if randomize_options:
-                letter = chr(65 + index)
-            else:
-                letter = option["letter"]
+            letter = option["letter"]
+
+            question_html += '<div class="option">'
+
+            # Show original labels only in Static mode.
+            if not randomize_options:
+
+                question_html += (
+                    f"<strong>{escape(str(letter))}.</strong>"
+                )
 
             question_html += f"""
-            <div class="option">
-
-                <strong>{escape(str(letter))}.</strong>
-
                 <span>{escape(str(option["text"]))}</span>
 
             </div>
@@ -154,7 +156,6 @@ def render_question(question, randomize_options=False):
 
     # --------------------------------------------------------
     # MISSING INFORMATION
-    # ONLY FOR INCOMPLETE QUESTIONS
     # --------------------------------------------------------
 
     if status == "incomplete":

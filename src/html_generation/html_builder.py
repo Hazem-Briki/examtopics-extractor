@@ -53,6 +53,43 @@ def build_html(questions, title, randomize=False):
 
     css = load_css()
 
+    # Shuffle questions in the browser on every page load.
+    shuffle_script = ""
+
+    if randomize:
+
+        shuffle_script = """
+        <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const container = document.querySelector(".container");
+
+            if (!container) {
+                return;
+            }
+
+            const questions = Array.from(
+                container.querySelectorAll(".question")
+            );
+
+            // Fisher-Yates shuffle
+            for (let i = questions.length - 1; i > 0; i--) {
+
+                const j = Math.floor(Math.random() * (i + 1));
+
+                [questions[i], questions[j]] =
+                    [questions[j], questions[i]];
+            }
+
+            // Reinsert questions in shuffled order.
+            questions.forEach(function (question) {
+                container.appendChild(question);
+            });
+
+        });
+        </script>
+        """
+
     return f"""<!DOCTYPE html>
 
 <html lang="en">
@@ -82,6 +119,8 @@ def build_html(questions, title, randomize=False):
         {content}
 
     </div>
+
+    {shuffle_script}
 
 </body>
 

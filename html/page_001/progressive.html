@@ -174,71 +174,6 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 6</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are selecting a pattern for a compliance Q&amp;A assistant that must answer policy questions with citations to the authoritative internal source set. Latency, cost, and audit predictability are prioritized. Which pattern is the best fit?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>augmented LLM with retrieval-augmented generation over the indexed authoritative corpus and citation rendering on each answer</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>a static prompt with the entire policy corpus concatenated into every request</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>a pure agent loop with open web-browsing tools to surface the most current policy information, without constraining retrieval to the authoritative internal corpus</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>multi-agent orchestration with a planner, researcher, and writer agent for every query</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430266-exam-ccar-p-topic-1-question-6-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
             <h2>Question 2</h2>
 
             <span class="status status-complete">
@@ -254,44 +189,24 @@ h1 {
         <div class="question-text">
             A managed agent deployment for claims triage has grown from 6 tools to 34 tools over 18 months as product teams added capabilities. Triage accuracy has declined from 91 percent to 78 percent, and average tool selection latency has increased by 2.3 seconds. A junior engineer has proposed adding a tool router agent in front of the current agent to filter the tool list per request. Which two findings should you present to justify capability decomposition before adding the router? (Choose two.) Each correct answer presents part of the solution.
         </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>The router pattern is well-documented across publicly available agent literature.</span>
+        <div class="options"><div class="option">
+                <span>Tool descriptions overlap across multiple claim categories within the agent’s tool set.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>B.</strong>
-
-                <span>The 34 tools serve four distinct claim workflow domains within the triage scope.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
                 <span>Several tools have not been invoked across the most recent 90 days of traffic.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>D.</strong>
-
-                <span>The proposed router introduces an additional model call on every incoming request.</span>
+                <span>The 34 tools serve four distinct claim workflow domains within the triage scope.</span>
 
             </div>
-            
             <div class="option">
+                <span>The router pattern is well-documented across publicly available agent literature.</span>
 
-                <strong>E.</strong>
-
-                <span>Tool descriptions overlap across multiple claim categories within the agent’s tool set.</span>
+            </div>
+            <div class="option">
+                <span>The proposed router introduces an additional model call on every incoming request.</span>
 
             </div>
             </div>
@@ -312,10 +227,10 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 18</h2>
+            <h2>Question 4</h2>
 
-            <span class="status status-review_required">
-                review_required
+            <span class="status status-complete">
+                complete
             </span>
 
         </div>
@@ -325,27 +240,29 @@ h1 {
         </div>
         
         <div class="question-text">
-            HOTSPOT You are evaluating model-selection claims used by a peer team. For each statement, select yes if the statement is generally true. Otherwise, select no.
+            You are comparing patterns for a batch document-classification job that follows fixed steps: extract metadata, classify, summarize, and persist. Which pattern is the best fit and why?
         </div>
-        
-        <div class="question-image">
+        <div class="options"><div class="option">
+                <span>A workflow pattern, because agentic patterns do not support tool invocations and therefore cannot execute the persist step that writes results to the downstream store.</span>
 
-            <img
-                src="https://img.examtopics.com/ccar-p/image15.png"
-                alt="Question 18"
-                loading="lazy"
-            >
+            </div>
+            <div class="option">
+                <span>An agentic pattern, because agents are categorically more accurate than workflows and therefore always preferable regardless of step predictability.</span>
 
-        </div>
-        
-        <div class="empty-options">
-            Options are not available.
-        </div>
-        
+            </div>
+            <div class="option">
+                <span>An agentic pattern, because the open-ended planning capability of agents produces more consistent structured outputs than a fixed workflow graph on classification tasks.</span>
+
+            </div>
+            <div class="option">
+                <span>A workflow pattern, because the steps are well-defined and predictable per-request token cost is preferred over flexibility.</span>
+
+            </div>
+            </div>
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430249-exam-ccar-p-topic-1-question-18-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430216-exam-ccar-p-topic-1-question-4-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -359,7 +276,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 17</h2>
+            <h2>Question 8</h2>
 
             <span class="status status-review_required">
                 review_required
@@ -372,14 +289,14 @@ h1 {
         </div>
         
         <div class="question-text">
-            HOTSPOT You are evaluating prompting claims in a peer’s design document. For each claim, select yes if the claim reflects sound practice. Otherwise, select no.
+            HOTSPOT You are sequencing decomposed components in an invoice-processing pipeline. For each of the decomposed components, select the execution layer it belongs to: “Pre-Processing”, “Model Stage”, or “Post-Processing”.
         </div>
         
         <div class="question-image">
 
             <img
-                src="https://img.examtopics.com/ccar-p/image13.png"
-                alt="Question 17"
+                src="https://img.examtopics.com/ccar-p/image5.png"
+                alt="Question 8"
                 loading="lazy"
             >
 
@@ -392,7 +309,7 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430326-exam-ccar-p-topic-1-question-17-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430298-exam-ccar-p-topic-1-question-8-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -406,7 +323,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 3</h2>
+            <h2>Question 15</h2>
 
             <span class="status status-review_required">
                 review_required
@@ -419,14 +336,14 @@ h1 {
         </div>
         
         <div class="question-text">
-            HOTSPOT You are reviewing a peer’s end-to-end design for a Claude-based platform expected to scale to thousands of concurrent users. For each statement, indicate yes if the statement reflects a sound architectural practice. Otherwise, select no.
+            HOTSPOT You are evaluating retrieval-strategy claims used by a peer team. For each claim, select yes if the statement is generally accurate. Otherwise, select no.
         </div>
         
         <div class="question-image">
 
             <img
-                src="https://img.examtopics.com/ccar-p/image3.png"
-                alt="Question 3"
+                src="https://img.examtopics.com/ccar-p/image11.png"
+                alt="Question 15"
                 loading="lazy"
             >
 
@@ -439,7 +356,7 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430274-exam-ccar-p-topic-1-question-3-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430337-exam-ccar-p-topic-1-question-15-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -453,7 +370,299 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 19</h2>
+            <h2>Question 11</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are reviewing a peer’s draft system prompt that contains contradictory instructions: one section says to never speculate beyond the supplied source, and another says to confidently fill in any gaps. Which response is most appropriate?
+        </div>
+        <div class="options"><div class="option">
+                <span>Add a priority-ordering instruction that tells the model to evaluate all available instructions and apply the most contextually appropriate one on each request.</span>
+
+            </div>
+            <div class="option">
+                <span>Increase the temperature setting so that output randomness masks the contradictions.</span>
+
+            </div>
+            <div class="option">
+                <span>Keep both contradictory instructions in place and rely on the model to select which one to follow on each individual request, accepting inconsistent behavior as a result.</span>
+
+            </div>
+            <div class="option">
+                <span>Resolve the contradiction by removing or rewording the gap-filling instruction so the prompt consistently constrains the model to source-supported content.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430238-exam-ccar-p-topic-1-question-11-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 1</h2>
+
+            <span class="status status-review_required">
+                review_required
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            HOTSPOT You are a solution architect evaluating candidate use cases for a Claude-based program. For each scenario, select yes if Claude is appropriate as the primary solution at the architectural level Otherwise, select no.
+        </div>
+        
+        <div class="question-image">
+
+            <img
+                src="https://img.examtopics.com/ccar-p/image1.png"
+                alt="Question 1"
+                loading="lazy"
+            >
+
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430342-exam-ccar-p-topic-1-question-1-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 6</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are selecting a pattern for a compliance Q&amp;A assistant that must answer policy questions with citations to the authoritative internal source set. Latency, cost, and audit predictability are prioritized. Which pattern is the best fit?
+        </div>
+        <div class="options"><div class="option">
+                <span>a static prompt with the entire policy corpus concatenated into every request</span>
+
+            </div>
+            <div class="option">
+                <span>a pure agent loop with open web-browsing tools to surface the most current policy information, without constraining retrieval to the authoritative internal corpus</span>
+
+            </div>
+            <div class="option">
+                <span>multi-agent orchestration with a planner, researcher, and writer agent for every query</span>
+
+            </div>
+            <div class="option">
+                <span>augmented LLM with retrieval-augmented generation over the indexed authoritative corpus and citation rendering on each answer</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430266-exam-ccar-p-topic-1-question-6-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 9</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are reviewing a customer-support agent’s configuration. Each candidate tool falls into one of four categories: (1) required to complete defined tasks (2) frequently used and reduces hand-offs (3) occasionally useful for unrelated work (4) speculative future utility Which categories should typically remain in the agent configuration?
+        </div>
+        <div class="options"><div class="option">
+                <span>Categories 1 and 2 only, because they map to defined tasks and the agent’s regular hand-offs.</span>
+
+            </div>
+            <div class="option">
+                <span>Only category 4, because speculative future-utility tools provide the most flexibility and should be configured even when no defined task currently requires them.</span>
+
+            </div>
+            <div class="option">
+                <span>All four categories, because broader tool access is categorically better for agent performance regardless of whether the tools map to defined tasks or regular hand-offs.</span>
+
+            </div>
+            <div class="option">
+                <span>Only category 3, because occasionally useful tools for unrelated work provide broader coverage and should take priority over tools required for the agent’s defined tasks.</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430201-exam-ccar-p-topic-1-question-9-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 14</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            You are designing the prompt for a ticket-triage classifier with thirty well-defined categories and clear category descriptions in the prompt. Which technique is most appropriate as the starting point?
+        </div>
+        <div class="options"><div class="option">
+                <span>a prompt that demands the model invent new categories when the supplied ones do not fit</span>
+
+            </div>
+            <div class="option">
+                <span>a zero-shot prompt that specifies the categories with their descriptions and the required output format</span>
+
+            </div>
+            <div class="option">
+                <span>a prompt with no category descriptions, expecting the model to infer the category set</span>
+
+            </div>
+            <div class="option">
+                <span>a chain-of-thought prompt for a routing decision that does not require multi-step reasoning</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430302-exam-ccar-p-topic-1-question-14-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 5</h2>
+
+            <span class="status status-complete">
+                complete
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            A platform team operates a self-hosted multi-agent system on Kubernetes that orchestrates seven specialized agents for invoice processing. The team spends approximately 40 percent of engineering capacity on infrastructure maintenance, message bus reliability, and agent state recovery. The CFO has asked you to evaluate moving to managed agent infrastructure to reclaim engineering capacity. The security officer requires that all customer financial data remain within an approved network boundary. Which factor should most heavily influence your recommendation?
+        </div>
+        <div class="options"><div class="option">
+                <span>whether managed agents support the current bus topology used by the platform team</span>
+
+            </div>
+            <div class="option">
+                <span>whether the current seven agents map cleanly to the patterns supported by managed agents</span>
+
+            </div>
+            <div class="option">
+                <span>whether managed agent data handling satisfies the network boundary required by security</span>
+
+            </div>
+            <div class="option">
+                <span>whether managed agents reduce per-invoice token costs across the existing processing volume</span>
+
+            </div>
+            </div>
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430310-exam-ccar-p-topic-1-question-5-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 12</h2>
 
             <span class="status status-incomplete">
                 incomplete
@@ -488,72 +697,7 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/1326262-exam-ccar-p-topic-1-question-19-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 7</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are a solution architect designing a Claude-based assistant with access to 60 internal tools across multiple business domains. Loading every tool definition on every request increases token usage and time to first response. Which design pattern best addresses this issue without sacrificing capability breadth?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>Hard-code a fixed set of five tools per request to reduce token usage, regardless of whether those tools are relevant to the current task.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>Apply progressive tool discovery so a curated initial subset is exposed and additional tools are loaded on demand based on the task.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>Use a separate model call to summarize all 60 tool definitions before each user turn.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>Increase the maximum context length and load all 60 tool definitions on every request, accepting the higher token cost and latency as necessary for full capability.</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430220-exam-ccar-p-topic-1-question-7-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/1364810-exam-ccar-p-topic-1-question-12-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -663,7 +807,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 8</h2>
+            <h2>Question 17</h2>
 
             <span class="status status-review_required">
                 review_required
@@ -676,14 +820,14 @@ h1 {
         </div>
         
         <div class="question-text">
-            HOTSPOT You are sequencing decomposed components in an invoice-processing pipeline. For each of the decomposed components, select the execution layer it belongs to: “Pre-Processing”, “Model Stage”, or “Post-Processing”.
+            HOTSPOT You are evaluating prompting claims in a peer’s design document. For each claim, select yes if the claim reflects sound practice. Otherwise, select no.
         </div>
         
         <div class="question-image">
 
             <img
-                src="https://img.examtopics.com/ccar-p/image5.png"
-                alt="Question 8"
+                src="https://img.examtopics.com/ccar-p/image13.png"
+                alt="Question 17"
                 loading="lazy"
             >
 
@@ -696,7 +840,7 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430298-exam-ccar-p-topic-1-question-8-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430326-exam-ccar-p-topic-1-question-17-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -710,7 +854,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 12</h2>
+            <h2>Question 19</h2>
 
             <span class="status status-incomplete">
                 incomplete
@@ -745,7 +889,7 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/1364810-exam-ccar-p-topic-1-question-12-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/1326262-exam-ccar-p-topic-1-question-19-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -759,7 +903,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 5</h2>
+            <h2>Question 7</h2>
 
             <span class="status status-complete">
                 complete
@@ -772,45 +916,29 @@ h1 {
         </div>
         
         <div class="question-text">
-            A platform team operates a self-hosted multi-agent system on Kubernetes that orchestrates seven specialized agents for invoice processing. The team spends approximately 40 percent of engineering capacity on infrastructure maintenance, message bus reliability, and agent state recovery. The CFO has asked you to evaluate moving to managed agent infrastructure to reclaim engineering capacity. The security officer requires that all customer financial data remain within an approved network boundary. Which factor should most heavily influence your recommendation?
+            You are a solution architect designing a Claude-based assistant with access to 60 internal tools across multiple business domains. Loading every tool definition on every request increases token usage and time to first response. Which design pattern best addresses this issue without sacrificing capability breadth?
         </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>whether the current seven agents map cleanly to the patterns supported by managed agents</span>
+        <div class="options"><div class="option">
+                <span>Increase the maximum context length and load all 60 tool definitions on every request, accepting the higher token cost and latency as necessary for full capability.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>B.</strong>
-
-                <span>whether managed agents support the current bus topology used by the platform team</span>
+                <span>Hard-code a fixed set of five tools per request to reduce token usage, regardless of whether those tools are relevant to the current task.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>C.</strong>
-
-                <span>whether managed agents reduce per-invoice token costs across the existing processing volume</span>
+                <span>Use a separate model call to summarize all 60 tool definitions before each user turn.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>D.</strong>
-
-                <span>whether managed agent data handling satisfies the network boundary required by security</span>
+                <span>Apply progressive tool discovery so a curated initial subset is exposed and additional tools are loaded on demand based on the task.</span>
 
             </div>
             </div>
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430310-exam-ccar-p-topic-1-question-5-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430220-exam-ccar-p-topic-1-question-7-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -824,137 +952,7 @@ h1 {
 
         <div class="question-header">
 
-            <h2>Question 14</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are designing the prompt for a ticket-triage classifier with thirty well-defined categories and clear category descriptions in the prompt. Which technique is most appropriate as the starting point?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>a prompt that demands the model invent new categories when the supplied ones do not fit</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>a prompt with no category descriptions, expecting the model to infer the category set</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>a zero-shot prompt that specifies the categories with their descriptions and the required output format</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>a chain-of-thought prompt for a routing decision that does not require multi-step reasoning</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430302-exam-ccar-p-topic-1-question-14-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 11</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are reviewing a peer’s draft system prompt that contains contradictory instructions: one section says to never speculate beyond the supplied source, and another says to confidently fill in any gaps. Which response is most appropriate?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>Resolve the contradiction by removing or rewording the gap-filling instruction so the prompt consistently constrains the model to source-supported content.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>Keep both contradictory instructions in place and rely on the model to select which one to follow on each individual request, accepting inconsistent behavior as a result.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>Add a priority-ordering instruction that tells the model to evaluate all available instructions and apply the most contextually appropriate one on each request.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>Increase the temperature setting so that output randomness masks the contradictions.</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430238-exam-ccar-p-topic-1-question-11-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 15</h2>
+            <h2>Question 3</h2>
 
             <span class="status status-review_required">
                 review_required
@@ -967,14 +965,14 @@ h1 {
         </div>
         
         <div class="question-text">
-            HOTSPOT You are evaluating retrieval-strategy claims used by a peer team. For each claim, select yes if the statement is generally accurate. Otherwise, select no.
+            HOTSPOT You are reviewing a peer’s end-to-end design for a Claude-based platform expected to scale to thousands of concurrent users. For each statement, indicate yes if the statement reflects a sound architectural practice. Otherwise, select no.
         </div>
         
         <div class="question-image">
 
             <img
-                src="https://img.examtopics.com/ccar-p/image11.png"
-                alt="Question 15"
+                src="https://img.examtopics.com/ccar-p/image3.png"
+                alt="Question 3"
                 loading="lazy"
             >
 
@@ -987,7 +985,54 @@ h1 {
         <div class="source-link">
 
             <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430337-exam-ccar-p-topic-1-question-15-discussion/"
+                href="https://www.examtopics.com/discussions/anthropic/view/430274-exam-ccar-p-topic-1-question-3-discussion/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open original question
+            </a>
+
+        </div>
+        </article>
+
+    <article class="question">
+
+        <div class="question-header">
+
+            <h2>Question 18</h2>
+
+            <span class="status status-review_required">
+                review_required
+            </span>
+
+        </div>
+    
+        <div class="publication-date">
+            Publication date: 2026-09-16
+        </div>
+        
+        <div class="question-text">
+            HOTSPOT You are evaluating model-selection claims used by a peer team. For each statement, select yes if the statement is generally true. Otherwise, select no.
+        </div>
+        
+        <div class="question-image">
+
+            <img
+                src="https://img.examtopics.com/ccar-p/image15.png"
+                alt="Question 18"
+                loading="lazy"
+            >
+
+        </div>
+        
+        <div class="empty-options">
+            Options are not available.
+        </div>
+        
+        <div class="source-link">
+
+            <a
+                href="https://www.examtopics.com/discussions/anthropic/view/430249-exam-ccar-p-topic-1-question-18-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -1016,35 +1061,19 @@ h1 {
         <div class="question-text">
             You are designing a content moderation classifier that processes high volumes of user-generated comments under a tight per-message latency budget using well-defined classification labels. Which model selection best aligns with the workload?
         </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>Haiku, because its latency and cost profile align with high-volume classification workloads that require limited reasoning depth.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
+        <div class="options"><div class="option">
                 <span>Sonnet with extended thinking enabled, because deeper reasoning should be applied to every moderation request to improve edge-case handling.</span>
 
             </div>
-            
             <div class="option">
+                <span>Haiku, because its latency and cost profile align with high-volume classification workloads that require limited reasoning depth.</span>
 
-                <strong>C.</strong>
-
+            </div>
+            <div class="option">
                 <span>Sonnet, because larger general-purpose models are preferred even when workload latency requirements are strict.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>D.</strong>
-
                 <span>Opus, because every moderation decision requires maximum reasoning depth regardless of classification complexity.</span>
 
             </div>
@@ -1053,53 +1082,6 @@ h1 {
 
             <a
                 href="https://www.examtopics.com/discussions/anthropic/view/430330-exam-ccar-p-topic-1-question-16-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 1</h2>
-
-            <span class="status status-review_required">
-                review_required
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            HOTSPOT You are a solution architect evaluating candidate use cases for a Claude-based program. For each scenario, select yes if Claude is appropriate as the primary solution at the architectural level Otherwise, select no.
-        </div>
-        
-        <div class="question-image">
-
-            <img
-                src="https://img.examtopics.com/ccar-p/image1.png"
-                alt="Question 1"
-                loading="lazy"
-            >
-
-        </div>
-        
-        <div class="empty-options">
-            Options are not available.
-        </div>
-        
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430342-exam-ccar-p-topic-1-question-1-discussion/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -1128,35 +1110,19 @@ h1 {
         <div class="question-text">
             You are investigating an MCP server that fails on first launch but succeeds on subsequent runs. The system permission dialogs appeared on first launch. Which response is most appropriate?
         </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
+        <div class="options"><div class="option">
                 <span>Recognize the first-run permission grant as the cause, document the expected behavior in onboarding guidance, and confirm that subsequent runs succeed.</span>
 
             </div>
-            
             <div class="option">
-
-                <strong>B.</strong>
-
-                <span>Disable operating system permission dialogs entirely, accept the resulting security implications, and proceed without confirming whether the failure recurs.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
                 <span>Reinstall the operating system to clear all permission state, and do not first confirm whether the one-time permission grant was the actual cause of failure.</span>
 
             </div>
-            
             <div class="option">
+                <span>Disable operating system permission dialogs entirely, accept the resulting security implications, and proceed without confirming whether the failure recurs.</span>
 
-                <strong>D.</strong>
-
+            </div>
+            <div class="option">
                 <span>Treat the first-run failure as a permanent fault, replace the MCP server with an alternative implementation, and do not verify whether subsequent runs succeed.</span>
 
             </div>
@@ -1174,137 +1140,39 @@ h1 {
         </div>
         </article>
 
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 4</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are comparing patterns for a batch document-classification job that follows fixed steps: extract metadata, classify, summarize, and persist. Which pattern is the best fit and why?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>An agentic pattern, because agents are categorically more accurate than workflows and therefore always preferable regardless of step predictability.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>An agentic pattern, because the open-ended planning capability of agents produces more consistent structured outputs than a fixed workflow graph on classification tasks.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>A workflow pattern, because the steps are well-defined and predictable per-request token cost is preferred over flexibility.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>A workflow pattern, because agentic patterns do not support tool invocations and therefore cannot execute the persist step that writes results to the downstream store.</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430216-exam-ccar-p-topic-1-question-4-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
-    <article class="question">
-
-        <div class="question-header">
-
-            <h2>Question 9</h2>
-
-            <span class="status status-complete">
-                complete
-            </span>
-
-        </div>
-    
-        <div class="publication-date">
-            Publication date: 2026-09-16
-        </div>
-        
-        <div class="question-text">
-            You are reviewing a customer-support agent’s configuration. Each candidate tool falls into one of four categories: (1) required to complete defined tasks (2) frequently used and reduces hand-offs (3) occasionally useful for unrelated work (4) speculative future utility Which categories should typically remain in the agent configuration?
-        </div>
-        <div class="options">
-            <div class="option">
-
-                <strong>A.</strong>
-
-                <span>Only category 3, because occasionally useful tools for unrelated work provide broader coverage and should take priority over tools required for the agent’s defined tasks.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>B.</strong>
-
-                <span>Only category 4, because speculative future-utility tools provide the most flexibility and should be configured even when no defined task currently requires them.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>C.</strong>
-
-                <span>All four categories, because broader tool access is categorically better for agent performance regardless of whether the tools map to defined tasks or regular hand-offs.</span>
-
-            </div>
-            
-            <div class="option">
-
-                <strong>D.</strong>
-
-                <span>Categories 1 and 2 only, because they map to defined tasks and the agent’s regular hand-offs.</span>
-
-            </div>
-            </div>
-        <div class="source-link">
-
-            <a
-                href="https://www.examtopics.com/discussions/anthropic/view/430201-exam-ccar-p-topic-1-question-9-discussion/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Open original question
-            </a>
-
-        </div>
-        </article>
-
     </div>
+
+    
+        <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const container = document.querySelector(".container");
+
+            if (!container) {
+                return;
+            }
+
+            const questions = Array.from(
+                container.querySelectorAll(".question")
+            );
+
+            // Fisher-Yates shuffle
+            for (let i = questions.length - 1; i > 0; i--) {
+
+                const j = Math.floor(Math.random() * (i + 1));
+
+                [questions[i], questions[j]] =
+                    [questions[j], questions[i]];
+            }
+
+            // Reinsert questions in shuffled order.
+            questions.forEach(function (question) {
+                container.appendChild(question);
+            });
+
+        });
+        </script>
+        
 
 </body>
 

@@ -17,10 +17,7 @@ if str(PROJECT_DIR) not in sys.path:
 # CONFIGURATION
 # ============================================================
 
-from config.settings import (
-    QUESTION_IDS_FILE as MASTER_FILE,
-    QUESTIONS_FILE as EXTRACTED_FILE
-)
+from config.settings import QUESTIONS_FILE
 
 
 # ============================================================
@@ -36,118 +33,81 @@ from src.html_generation.html_helpers import (
 
 
 # ============================================================
-# LOAD AND MERGE QUESTIONS
+# LOAD QUESTIONS
 # ============================================================
 
 def load_all_questions():
 
-    master_questions = load_json_file(MASTER_FILE)
+    questions = load_json_file(QUESTIONS_FILE)
 
-    extracted_questions = load_json_file(EXTRACTED_FILE)
-
-    print(f"Master JSON records: {len(master_questions)}")
-    print(f"Extracted JSON records: {len(extracted_questions)}")
-
-    # Index extracted questions by question number.
-    extracted_by_number = {}
-
-    for question in extracted_questions:
-
-        number = get_question_number(question)
-
-        if number is not None:
-            extracted_by_number[str(number)] = question
+    print(f"Questions JSON records: {len(questions)}")
 
     all_questions = []
 
-    # Preserve original master JSON order.
-    for index, master_question in enumerate(master_questions):
+    for index, question in enumerate(questions):
 
-        number = get_question_number(master_question)
+        # Preserve the original record.
+        merged = dict(question)
+
+        number = get_question_number(question)
 
         if number is None:
             number = index + 1
 
-        number = str(number)
-
-        extracted = extracted_by_number.get(number, {})
-
-        # Start with the master record.
-        merged = dict(master_question)
-
-        # Merge extracted data.
-        merged.update(extracted)
-
-        merged["number"] = number
+        merged["number"] = str(number)
 
         # ----------------------------------------------------
         # QUESTION ID
         # ----------------------------------------------------
 
         merged["id"] = get_first_value(
-            extracted.get("id"),
-            extracted.get("question_id"),
-            master_question.get("id"),
-            master_question.get("question_id")
+            question.get("id"),
+            question.get("question_id")
         )
 
         # ----------------------------------------------------
         # URL
         # ----------------------------------------------------
 
-        merged["url"] = get_first_value(
-            extracted.get("url"),
-            master_question.get("url")
-        )
+        merged["url"] = question.get("url")
 
         # ----------------------------------------------------
         # QUESTION TEXT
         # ----------------------------------------------------
 
-        merged["question_text"] = get_first_value(
-            extracted.get("question_text"),
-            master_question.get("question_text"),
-            ""
+        merged["question_text"] = (
+            question.get("question_text") or ""
         )
 
         # ----------------------------------------------------
         # OPTIONS
         # ----------------------------------------------------
 
-        merged["options"] = get_first_value(
-            extracted.get("options"),
-            master_question.get("options"),
-            []
+        merged["options"] = (
+            question.get("options") or []
         )
 
         # ----------------------------------------------------
         # IMAGES
         # ----------------------------------------------------
 
-        merged["images"] = get_first_value(
-            extracted.get("images"),
-            master_question.get("images"),
-            []
+        merged["images"] = (
+            question.get("images") or []
         )
 
         # ----------------------------------------------------
         # PUBLICATION DATE
         # ----------------------------------------------------
 
-        merged["publication_date"] = get_first_value(
-            normalize_date(extracted),
-            normalize_date(master_question)
-        )
+        merged["publication_date"] = normalize_date(question)
 
         # ----------------------------------------------------
         # EXTRACTION STATUS
         # ----------------------------------------------------
 
         status = get_first_value(
-            extracted.get("extraction_status"),
-            extracted.get("status"),
-            master_question.get("extraction_status"),
-            master_question.get("status"),
+            question.get("extraction_status"),
+            question.get("status"),
             "incomplete"
         )
 
@@ -156,9 +116,7 @@ def load_all_questions():
         if status == "completed":
             status = "complete"
 
-        status = status.replace(" ", "_")
-
-        merged["extraction_status"] = status
+        merged["extraction_status"] = status.replace(" ", "_")
 
         all_questions.append(merged)
 
